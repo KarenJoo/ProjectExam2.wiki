@@ -1,1 +1,1 @@
-This projects documentation pagae
+This projects documentation page
